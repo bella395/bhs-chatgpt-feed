@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T01:37:21Z",
+  "generated_at": "2026-12-11T04:27:11Z",
   "rows": 2014,
-  "items_grouped": 732,
-  "groups": 31,
-  "standalone": 1282,
+  "items_grouped": 1852,
+  "groups": 79,
+  "standalone": 162,
   "label_pages_requested": 90,
-  "label_pages_failed": 55,
-  "label_pages_skipped": 49
+  "label_pages_failed": 2,
+  "label_pages_skipped": 0
 }
